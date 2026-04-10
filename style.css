@@ -1,0 +1,38 @@
+body {
+    text-align: center;
+    font-family: Arial;
+}
+
+.semaforo {
+    width: 100px;
+    margin: 20px auto;
+    padding: 10px;
+    background-color: black;
+    border-radius: 10px;
+}
+
+.luz {
+    width: 60px;
+    height: 60px;
+    margin: 10px auto;
+    border-radius: 50%;
+    opacity: 0.3; 
+}
+
+
+.rojo {
+    background-color: red;
+}
+
+.naranja {
+    background-color: orange;
+}
+
+.verde {
+    background-color: green;
+}
+
+
+.activo {
+    opacity: 1;
+}
